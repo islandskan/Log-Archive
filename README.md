@@ -15,7 +15,7 @@ A tool to archive logs on a set schedule. This project is part of [roadmap.sh](h
 
 1. Clone repo:
 ```bash
-git clone <repo-url>
+git clone https://github.com/islandskan/Log-Archive
 cd log-archive
 ```
 
